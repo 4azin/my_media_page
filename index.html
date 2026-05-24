@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — 홍길동</title>
+  <meta name="description" content="영상 감독 홍길동의 포트폴리오. 단편영화, 영상 작업물 아카이브." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== BOOK CONTAINER ========== -->
+  <div class="book-scene">
+
+    <!-- Navigation arrows -->
+    <button class="nav-arrow nav-prev" id="prevBtn" aria-label="이전 페이지">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <button class="nav-arrow nav-next" id="nextBtn" aria-label="다음 페이지">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <!-- Page indicator -->
+    <div class="page-indicator" id="pageIndicator"></div>
+
+    <!-- ===== SPREAD 0: COVER ===== -->
+    <div class="spread active" data-spread="0" id="spread-0">
+      <div class="book-wrapper cover-wrapper">
+        <div class="page cover-page">
+          <div class="cover-bg">
+            <img src="assets/cover.png" alt="" class="cover-img" />
+            <div class="cover-overlay"></div>
+          </div>
+          <div class="cover-content">
+            <span class="cover-label">PORTFOLIO 2024 — 2026</span>
+            <h1 class="cover-title">홍길동</h1>
+            <div class="cover-divider"></div>
+            <p class="cover-subtitle">Filmmaker &amp; Visual Storyteller</p>
+            <p class="cover-intro">이야기를 영상으로 빚어내는 사람.<br/>감정의 결을 프레임 안에 담습니다.</p>
+            <div class="cover-meta">
+              <span>Seoul, Korea</span>
+              <span class="meta-dot"></span>
+              <span>film@portfolio.com</span>
+            </div>
+            <div class="cover-scroll-hint">
+              <span>펼쳐보기</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SPREAD 1: 잉여로운 프로젝트 (pages 1–2) ===== -->
+    <div class="spread" data-spread="1" id="spread-1">
+      <div class="book-wrapper">
+        <!-- Left page -->
+        <div class="page page-left">
+          <div class="page-inner">
+            <div class="page-img-full">
+              <img src="assets/proj-surplus.png" alt="잉여로운 스틸컷" />
+              <div class="img-overlay-gradient"></div>
+              <div class="img-caption-overlay">
+                <span class="caption-tag">SHORT FILM</span>
+                <span class="caption-year">2025</span>
+              </div>
+            </div>
+            <div class="page-text-under-img">
+              <p class="pull-quote">"남겨진 시간 속에서<br/>비로소 자유를 찾다"</p>
+              <div class="credit-block">
+                <span class="credit-role">감독 · 각본</span>
+                <span class="credit-name">홍길동</span>
+              </div>
+              <div class="credit-block">
+                <span class="credit-role">촬영</span>
+                <span class="credit-name">김철수</span>
+              </div>
+              <div class="credit-block">
+                <span class="credit-role">러닝타임</span>
+                <span class="credit-name">24분</span>
+              </div>
+            </div>
+          </div>
+          <span class="page-number">1</span>
+        </div>
+        <!-- Right page -->
+        <div class="page page-right">
+          <div class="page-inner">
+            <div class="spread-header">
+              <span class="section-label">01</span>
+              <div class="section-line"></div>
+            </div>
+            <h2 class="spread-title">잉여로운</h2>
+            <p class="spread-subtitle">— 단편영화 —</p>
+            <div class="text-columns">
+              <p>도시의 외곽, 낡은 원룸에 홀로 남겨진 청년의 이야기를 그린 단편영화. 고용 불안과 사회적 고립 속에서 스스로를 '잉여'라 칭하는 주인공이, 어느 날 우연히 이웃의 삶을 들여다보게 되며 벌어지는 미묘한 변화를 담았다.</p>
+              <p>미니멀한 공간 연출과 자연광 중심의 촬영으로, 일상의 고요함 속에 숨은 감정의 파동을 포착하고자 했다. 관객이 주인공의 시선으로 세상을 바라보도록 1인칭 시점을 적극 활용하였다.</p>
+              <p>2025 대학 영화제 본선 진출작. 심사위원들로부터 "청년 세대의 감정을 가장 진솔하게 담아낸 작품"이라는 평가를 받았다.</p>
+            </div>
+            <a href="project-surplus.html" class="read-more-link">작품 상세 보기 →</a>
+            <div class="detail-grid">
+              <div class="detail-item">
+                <span class="detail-label">Genre</span>
+                <span class="detail-value">드라마</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Format</span>
+                <span class="detail-value">Digital 4K</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Camera</span>
+                <span class="detail-value">Sony FX6</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Color</span>
+                <span class="detail-value">DaVinci Resolve</span>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="tag"># 단편영화</span>
+              <span class="tag"># 청년</span>
+              <span class="tag"># 드라마</span>
+              <span class="tag"># 영화제</span>
+            </div>
+          </div>
+          <span class="page-number">2</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SPREAD 2: 출목지역 프로젝트 (pages 3–4) ===== -->
+    <div class="spread" data-spread="2" id="spread-2">
+      <div class="book-wrapper">
+        <div class="page page-left">
+          <div class="page-inner">
+            <div class="spread-header">
+              <span class="section-label">02</span>
+              <div class="section-line"></div>
+            </div>
+            <h2 class="spread-title">출목지역</h2>
+            <p class="spread-subtitle">— 단편영화 —</p>
+            <div class="text-columns">
+              <p>서울 외곽의 한 재개발 예정 지역. 곧 사라질 마을에 마지막까지 남아 있는 사람들의 이야기를 담은 다큐멘터리 형식의 단편영화. 기억과 장소, 공동체의 의미를 탐구한다.</p>
+              <p>안개 낀 새벽부터 해질녘까지의 빛의 변화를 장시간 촬영하여, 시간이 지나도 변하지 않는 것과 돌이킬 수 없이 변해가는 것의 대비를 시각적으로 표현하였다.</p>
+              <p>인터뷰와 관찰 촬영을 병행한 하이브리드 다큐멘터리 기법을 활용했으며, 주민들의 실제 목소리를 내레이션으로 사용하여 진정성을 높였다.</p>
+            </div>
+            <a href="project-chulmok.html" class="read-more-link">작품 상세 보기 →</a>
+            <div class="detail-grid">
+              <div class="detail-item">
+                <span class="detail-label">Genre</span>
+                <span class="detail-value">다큐 드라마</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Format</span>
+                <span class="detail-value">Digital 4K / 16mm</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Runtime</span>
+                <span class="detail-value">32분</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Edit</span>
+                <span class="detail-value">Premiere Pro</span>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="tag"># 다큐멘터리</span>
+              <span class="tag"># 재개발</span>
+              <span class="tag"># 공동체</span>
+              <span class="tag"># 기억</span>
+            </div>
+          </div>
+          <span class="page-number">3</span>
+        </div>
+        <div class="page page-right">
+          <div class="page-inner">
+            <div class="page-img-full">
+              <img src="assets/proj-chulmok.png" alt="출목지역 스틸컷" />
+              <div class="img-overlay-gradient"></div>
+              <div class="img-caption-overlay">
+                <span class="caption-tag">DOCU-DRAMA</span>
+                <span class="caption-year">2024</span>
+              </div>
+            </div>
+            <div class="page-text-under-img">
+              <p class="pull-quote">"사라지는 것들에 대한<br/>마지막 기록"</p>
+              <div class="credit-block">
+                <span class="credit-role">감독 · 촬영</span>
+                <span class="credit-name">홍길동</span>
+              </div>
+              <div class="credit-block">
+                <span class="credit-role">편집</span>
+                <span class="credit-name">이영희</span>
+              </div>
+              <div class="credit-block">
+                <span class="credit-role">음악</span>
+                <span class="credit-name">박지훈</span>
+              </div>
+            </div>
+          </div>
+          <span class="page-number">4</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SPREAD 3: 그 외 영상 프로젝트 (pages 5–6) ===== -->
+    <div class="spread" data-spread="3" id="spread-3">
+      <div class="book-wrapper">
+        <div class="page page-left">
+          <div class="page-inner">
+            <div class="page-img-full">
+              <img src="assets/proj-video.png" alt="영상 프로젝트" />
+              <div class="img-overlay-gradient"></div>
+              <div class="img-caption-overlay">
+                <span class="caption-tag">FILMOGRAPHY</span>
+                <span class="caption-year">2023 — 2026</span>
+              </div>
+            </div>
+            <div class="page-text-under-img">
+              <p class="pull-quote">"카메라 뒤에서<br/>세상을 읽는 방법"</p>
+            </div>
+          </div>
+          <span class="page-number">5</span>
+        </div>
+        <div class="page page-right">
+          <div class="page-inner">
+            <div class="spread-header">
+              <span class="section-label">03</span>
+              <div class="section-line"></div>
+            </div>
+            <h2 class="spread-title">그 외<br/>영상 프로젝트</h2>
+            <p class="spread-subtitle">— 뮤직비디오, 광고, 실험 영상 —</p>
+
+            <div class="filmography-list">
+              <div class="film-entry">
+                <span class="film-year">2026</span>
+                <div class="film-info">
+                  <strong class="film-title">새벽의 주파수</strong>
+                  <span class="film-type">뮤직비디오</span>
+                  <p class="film-desc">인디 밴드 '무중력'의 타이틀곡 뮤직비디오. 원테이크 촬영 기법으로 4분간의 몽환적 여정을 담았다.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2025</span>
+                <div class="film-info">
+                  <strong class="film-title">기억 저편</strong>
+                  <span class="film-type">실험 영상</span>
+                  <p class="film-desc">기억의 왜곡을 시각적으로 표현한 3분 실험 영상. 다중 노출과 프리즘 촬영 기법을 활용.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2024</span>
+                <div class="film-info">
+                  <strong class="film-title">로컬 브루어리</strong>
+                  <span class="film-type">브랜드 필름</span>
+                  <p class="film-desc">수제 맥주 브랜드의 스토리를 담은 2분 광고 영상. 제품의 제조 과정을 시네마틱하게 연출.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2023</span>
+                <div class="film-info">
+                  <strong class="film-title">골목 사이</strong>
+                  <span class="film-type">숏 다큐</span>
+                  <p class="film-desc">서울 을지로 인쇄 골목의 장인들을 인터뷰한 8분 다큐멘터리.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="page-number">6</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SPREAD 4: 기타 프로젝트 (pages 7–8) ===== -->
+    <div class="spread" data-spread="4" id="spread-4">
+      <div class="book-wrapper">
+        <div class="page page-left">
+          <div class="page-inner">
+            <div class="spread-header">
+              <span class="section-label">04</span>
+              <div class="section-line"></div>
+            </div>
+            <h2 class="spread-title">기타<br/>프로젝트</h2>
+            <p class="spread-subtitle">— 웹, 디자인, 기획 —</p>
+
+            <div class="filmography-list">
+              <div class="film-entry">
+                <span class="film-year">2026</span>
+                <div class="film-info">
+                  <strong class="film-title">포트폴리오 웹사이트</strong>
+                  <span class="film-type">웹 개발</span>
+                  <p class="film-desc">HTML, CSS, JavaScript로 제작한 인터랙티브 북 스타일 포트폴리오 사이트. Vercel 배포.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2025</span>
+                <div class="film-info">
+                  <strong class="film-title">영화제 아이덴티티</strong>
+                  <span class="film-type">그래픽 디자인</span>
+                  <p class="film-desc">대학 영화제의 포스터, 프로그램 북, 티켓 등 전체 비주얼 아이덴티티 디자인.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2024</span>
+                <div class="film-info">
+                  <strong class="film-title">영상 제작 워크숍</strong>
+                  <span class="film-type">교육 기획</span>
+                  <p class="film-desc">비전공자 대상 영상 제작 입문 워크숍 기획 및 진행. 총 4회, 참여자 60명.</p>
+                </div>
+              </div>
+              <div class="film-entry">
+                <span class="film-year">2023</span>
+                <div class="film-info">
+                  <strong class="film-title">사진 에세이 《일상의 틈》</strong>
+                  <span class="film-type">포토 에세이</span>
+                  <p class="film-desc">서울의 일상 속 비일상적 순간을 포착한 사진 에세이. 전시회 개최.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="page-number">7</span>
+        </div>
+        <div class="page page-right">
+          <div class="page-inner">
+            <div class="page-img-full">
+              <img src="assets/proj-etc.png" alt="작업 환경" />
+              <div class="img-overlay-gradient"></div>
+            </div>
+            <div class="page-text-under-img">
+              <div class="colophon">
+                <h3 class="colophon-title">Contact</h3>
+                <div class="colophon-divider"></div>
+                <p class="colophon-text">
+                  <strong>홍길동</strong><br/>
+                  Filmmaker &amp; Visual Storyteller<br/><br/>
+                  film@portfolio.com<br/>
+                  github.com/wizard<br/>
+                  vimeo.com/wizard<br/><br/>
+                  Seoul, Korea
+                </p>
+                <p class="colophon-footnote">© 2026 All Rights Reserved.</p>
+              </div>
+            </div>
+          </div>
+          <span class="page-number">8</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Keyboard hint -->
+  <div class="keyboard-hint" id="keyboardHint">
+    <span>← → 방향키 또는 클릭으로 페이지를 넘기세요</span>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
