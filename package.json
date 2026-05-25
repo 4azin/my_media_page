@@ -1,6 +1,10 @@
 {
   "name": "daily-developer-portfolio",
   "version": "1.0.0",
-  "description": "Harry Potter Daily Prophet style portfolio website",
-  "private": true
+  "description": "Content creator portfolio website",
+  "private": true,
+  "scripts": {
+    "dev": "python -m http.server 4173 --bind 127.0.0.1",
+    "start": "python -m http.server 4173 --bind 127.0.0.1"
+  }
 }

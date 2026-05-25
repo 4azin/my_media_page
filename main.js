@@ -27,6 +27,14 @@
     }
   }
 
+  function setSpreadVisibility() {
+    spreads.forEach((spread, i) => {
+      const active = i === current;
+      spread.setAttribute('aria-hidden', active ? 'false' : 'true');
+      spread.inert = !active;
+    });
+  }
+
   // ── Go to spread ──
   function goTo(index) {
     if (index === current || isAnimating || index < 0 || index >= total) return;
@@ -61,6 +69,7 @@
 
     current = index;
     updateUI();
+    setSpreadVisibility();
   }
 
   function next() { goTo(current + 1); }
@@ -135,5 +144,6 @@
   // ── Init ──
   buildDots();
   updateUI();
+  setSpreadVisibility();
 
 })();
