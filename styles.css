@@ -249,7 +249,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.45) contrast(1.1) saturate(0.85);
+  filter: brightness(0.95) contrast(1.04) saturate(0.96);
 }
 
 .cover-img-portrait {
@@ -260,8 +260,12 @@ body {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to top, rgba(13,12,11,0.95) 0%, rgba(13,12,11,0.4) 50%, rgba(13,12,11,0.2) 100%),
-    linear-gradient(to right, rgba(13,12,11,0.3) 0%, transparent 50%);
+    linear-gradient(to top,
+      rgba(13,12,11,0.92) 0%,
+      rgba(13,12,11,0.72) 22%,
+      rgba(13,12,11,0.28) 54%,
+      rgba(255,255,255,0.08) 100%
+    );
 }
 
 .cover-content {
